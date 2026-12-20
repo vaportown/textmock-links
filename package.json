@@ -1,0 +1,27 @@
+{
+  "name": "@vaportown/textmock-links",
+  "version": "1.0.0",
+  "description": "Turn one dialogue into two editable text message mockups, one from each phone.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaportown/textmock-links.git"
+  },
+  "homepage": "https://github.com/vaportown/textmock-links#readme",
+  "bin": { "textmock-links": "cli.mjs" },
+  "types": "./index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./index.d.mts",
+      "import": "./index.mjs",
+      "default": "./index.mjs"
+    }
+  },
+  "files": ["cli.mjs", "index.mjs", "index.d.mts", "lib/textmock-link.mjs", "examples/story.json", "examples/story.txt", "examples/story.ts"],
+  "scripts": {
+    "test": "node --test --test-timeout=25000 test/*.test.mjs",
+    "check": "npm test && node test/packed.mjs"
+  }
+}
